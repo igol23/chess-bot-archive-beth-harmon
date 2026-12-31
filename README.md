@@ -1,15 +1,23 @@
 # Bot Archive (for Chess.com) — v1.1.0
 
-An unofficial Firefox & Chrome extension that restores **276 retired seasonal & event bots** across **58 groups** (2021–2026) directly into `chess.com/play/computer`, complete with live dialogue for **245 bots**, local crown tracking, archived event themes, and a built-in custom bot maker.
+An unofficial Firefox & Chrome extension that includes **283 bots across 59 groups**, including the fan-made Beth Harmon group directly into `chess.com/play/computer`, complete with live dialogue for **245 bots**, local crown tracking, archived event themes, and a built-in custom bot maker.
 
 > [!NOTE]
 > **Desktop Recommended:** This extension is built for desktop browsers (Firefox, Chrome, Edge, Brave, Opera). Mobile browsers are able to run this extension, but I don't fully support the extension to work with mobile browsers.
 
 > **Disclaimer:** This is an independent, non-commercial fan project. It is **not affiliated with, endorsed by, or sponsored by Chess.com**. It only modifies the computer-bot selection page, never saves archived or custom bot games to Chess.com's servers, and does not provide engine assistance, move suggestions, or anything affecting live games against human players.
 
+
+
+## Beth Harmon Edition (Fan-Made)
+
+This fork adds seven age-based Beth Harmon bots to the archive, with original fan-written in-game dialogue. Their ratings are 850 (age 8), 1200 (age 9), 1600 (age 10), 1800 (age 15), 2400 (age 17), 2500 (age 20), and 2700 (age 22). The group is listed under 2020 as **The Queen's Gambit**.
+
+The custom dialogue files are stored in `data/speech/custom-beth-*-BOT.txt`. These are newly written fan-made lines, not recovered or official Chess.com dialogue. Official character portraits are not redistributed in this public fork.
+
 ## Features
 
-- **276 Archived Bots / 58 Groups** spanning 2021–2026 (including Holiday, Halloween, Ghosts of Games Past, Mom Bots, Moo Deng, Chess Divers, Kingdom Chess, A.I. Bots, Queen of Chess, Chess: The Musical, Ultra 85, and more).
+- **283 Bots / 59 Groups**, including the Beth Harmon fan group (including Holiday, Halloween, Ghosts of Games Past, Mom Bots, Moo Deng, Chess Divers, Kingdom Chess, A.I. Bots, Queen of Chess, Chess: The Musical, Ultra 85, and more).
 - **245 Bots with Live Speech** served from official dialogue assets.
 - **Crowns & Local Progress Tracking:** Beaten bots display a crown badge, with progress backup/restore in Options.
 - **Custom Bot Maker & Share Codes:** Build your own custom bots right inside the extension and share them with others using import/export codes.
