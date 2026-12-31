@@ -18,7 +18,7 @@ The custom dialogue files are stored in `data/speech/custom-beth-*-BOT.txt`. The
 ## Features
 
 - **283 Bots / 59 Groups**, including the Beth Harmon fan group (including Holiday, Halloween, Ghosts of Games Past, Mom Bots, Moo Deng, Chess Divers, Kingdom Chess, A.I. Bots, Queen of Chess, Chess: The Musical, Ultra 85, and more).
-- **245 Bots with Live Speech** served from official dialogue assets.
+- **252 Bots with Live Speech** served from official dialogue assets.
 - **Crowns & Local Progress Tracking:** Beaten bots display a crown badge, with progress backup/restore in Options.
 - **Custom Bot Maker & Share Codes:** Build your own custom bots right inside the extension and share them with others using import/export codes.
 - **Year Filters, Elo Brackets & Random Bot:** Filter bots by year or rating range (`<800`, `800–1500`, `1500–2200`, `2200+`), or click the **Random** button to pick an opponent at random.
