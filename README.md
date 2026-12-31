@@ -1,6 +1,17 @@
+> [!IMPORTANT]
+> ## Beth Harmon Edition — Fan-Made Fork
+>
+> This is the **Beth Harmon Edition** of Chess Bot Archive. It adds seven age-based Beth Harmon bots in the **The Queen's Gambit (2020)** group, with ratings from **850 to 2700 Elo** and original fan-written in-game dialogue.
+>
+> **Bots:** Beth (8), Beth (9), Beth (10), Beth (15), Beth (17), Beth (20), and Beth (22).
+>
+> This is an unofficial community project, not affiliated with or endorsed by Chess.com or Netflix. Official character portraits are not redistributed in this public repository; the bots use a generic avatar here.
+
+---
+
 # Bot Archive (for Chess.com) — v1.1.0
 
-An unofficial Firefox & Chrome extension that includes **283 bots across 59 groups**, including the fan-made Beth Harmon group directly into `chess.com/play/computer`, complete with live dialogue for **245 bots**, local crown tracking, archived event themes, and a built-in custom bot maker.
+An unofficial Firefox & Chrome extension that includes **283 bots across 59 groups**, including the fan-made Beth Harmon group directly into `chess.com/play/computer`, complete with live dialogue for **252 bots**, local crown tracking, archived event themes, and a built-in custom bot maker.
 
 > [!NOTE]
 > **Desktop Recommended:** This extension is built for desktop browsers (Firefox, Chrome, Edge, Brave, Opera). Mobile browsers are able to run this extension, but I don't fully support the extension to work with mobile browsers.
